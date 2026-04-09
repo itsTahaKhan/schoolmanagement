@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f1f1;
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    width: 230px;
+    height: 100%;
+    background: #2b2b2b;
+    color: #fff;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 20px;
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.sidebar a:hover {
+    background: #444;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    left: 230px;
+    right: 0;
+    top: 0;
+    height: 60px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    z-index: 1000;
+}
+
+.navbar h3 {
+    margin: 0;
+    color: #333;
+}
+
+.navbar .user {
+    color: #666;
+    font-size: 14px;
+}
+/* main */
+.main {
+    margin-left: 230px; /* same as sidebar width */
+    margin-top: 60px;   /* same as navbar height */
+    padding: 20px;
+    overflow-x: hidden;  /* prevent horizontal scroll */
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+    overflow-x: auto; /* allow table to scroll within card if needed */
+
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h4 {
+    margin: 0;
+    font-size: 14px;
+    color: #777;
+}
+
+.card p {
+    font-size: 26px;
+    margin: 10px 0 0;
+    color: #222;
+}
+
+/* Section */
+.section {
+    margin-top: 30px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th, table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    font-size: 14px;
+}
+
+table th {
+    background: #f7f7f7;
+    color: #555;
+}
+
+.footer {
+    margin-left: 230px;
+    background: #fff;
+    border-top: 1px solid #ddd;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    color: #777;
+}
+
+.menu-item {
+    display: block;
+}
+
+.menu-link {
+    display: block;
+    padding: 12px 20px;
+    color: #ddd;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.menu-link:hover {
+    background: #444;
+}
+
+.submenu {
+    display: none;
+    background: #1f1f1f;
+}
+
+.submenu a {
+    display: block;
+    padding: 10px 40px;
+    font-size: 13px;
+    color: #bbb;
+    text-decoration: none;
+}
+
+.submenu a:hover {
+    background: #333;
+}
+
+.submenu a.active {
+    background: #444;
+    color: #fff;
+}
